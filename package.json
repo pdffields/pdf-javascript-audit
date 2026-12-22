@@ -1,0 +1,29 @@
+{
+  "name": "pdf-javascript-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF files for embedded /JavaScript, /JS, /OpenAction, /AA, /Launch, /SubmitForm, and /URI active actions locally.",
+  "type": "module",
+  "bin": {
+    "pdf-javascript-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "keywords": [
+    "pdf-javascript",
+    "remove-javascript-from-pdf",
+    "pdf-security",
+    "openaction",
+    "pdf-sanitizer",
+    "pdf-audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/remove-javascript-from-pdf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-javascript-audit.git"
+  }
+}
